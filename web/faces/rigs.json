@@ -1,0 +1,869 @@
+{
+ "_about": "NOT THE GAME: face rigs for the animated faces (faces.js, user 2026-11-01). Our own markup, no game pixels: texel rectangles on the head's texture tile (u, v inside the 256x256 tile, inclusive), and the head-local jaw vertices. The frames are generated at load from the model's own texels. sum = checksum of the head corners (faces.js faceSum), so a model whose head differs is never touched. flip 'v': the face is painted upside down on the tile; every rig row is then in face space (tile row = box v0 + box v1 - row). sum may be a list.",
+ "ark": {
+  "name": "Ark Thompson",
+  "models": [
+   "EV_002",
+   "EV_005",
+   "EV_008",
+   "EV_00B",
+   "EV_00E",
+   "EV_011",
+   "EV_014",
+   "EV_01A",
+   "EV_01D",
+   "EV_06B",
+   "EV_06E",
+   "EV_071",
+   "EV_074",
+   "EV_077"
+  ],
+  "coord": 2,
+  "first": 408,
+  "count": 576,
+  "sum": 583980285,
+  "tile": 1,
+  "box": [
+   18,
+   36,
+   46,
+   82
+  ],
+  "brows": [
+   {
+    "u0": 20,
+    "u1": 27,
+    "v0": 39,
+    "v1": 41,
+    "inner": 1
+   },
+   {
+    "u0": 36,
+    "u1": 43,
+    "v0": 39,
+    "v1": 41,
+    "inner": -1
+   }
+  ],
+  "eyes": [
+   {
+    "u0": 23,
+    "u1": 29,
+    "v0": 42,
+    "v1": 44,
+    "skin": 46
+   },
+   {
+    "u0": 35,
+    "u1": 41,
+    "v0": 42,
+    "v1": 44,
+    "skin": 46
+   }
+  ],
+  "mouth": {
+   "cx": 32.5,
+   "hw": 4.5,
+   "seam": 71,
+   "lip": [
+    72,
+    76
+   ],
+   "chin": [
+    77,
+    82
+   ],
+   "skin": 68,
+   "corners": [
+    28,
+    29,
+    35,
+    36
+   ]
+  },
+  "jaw": {
+   "hinge": [
+    40,
+    -95
+   ],
+   "deg": 3,
+   "_w": "head-local x (forward), y (down), z (side) of the corners that follow the chin, and how much (1 = the whole angle)",
+   "verts": [
+    [
+     120,
+     -56,
+     -12,
+     1
+    ],
+    [
+     120,
+     -56,
+     13,
+     1
+    ],
+    [
+     107,
+     -54,
+     -16,
+     1
+    ],
+    [
+     107,
+     -54,
+     19,
+     1
+    ],
+    [
+     82,
+     -41,
+     -28,
+     0.9
+    ],
+    [
+     82,
+     -41,
+     31,
+     0.9
+    ],
+    [
+     76,
+     -62,
+     -27,
+     0.7
+    ],
+    [
+     76,
+     -62,
+     31,
+     0.7
+    ],
+    [
+     45,
+     -50,
+     -44,
+     0.35
+    ],
+    [
+     45,
+     -50,
+     46,
+     0.35
+    ],
+    [
+     123,
+     -84,
+     -19,
+     0.3
+    ],
+    [
+     123,
+     -84,
+     20,
+     0.3
+    ],
+    [
+     103,
+     -85,
+     -37,
+     0.12
+    ],
+    [
+     103,
+     -85,
+     39,
+     0.12
+    ]
+   ]
+  }
+ },
+ "lott": {
+  "name": "Lott Klein",
+  "models": [
+   "EV_029",
+   "EV_032",
+   "EV_026",
+   "EV_035",
+   "EV_02C",
+   "EV_020"
+  ],
+  "_note": "EV_029 and EV_032 differ in a few chin uvs (two sums); EV_032's texels are recoloured but the layout is the same. Painted upside down: flip v, rig in face space.",
+  "coord": 2,
+  "first": 147,
+  "count": 462,
+  "sum": [
+   492479060,
+   94106376
+  ],
+  "tile": 1,
+  "flip": "v",
+  "box": [
+   4,
+   174,
+   30,
+   228
+  ],
+  "brows": [
+   {
+    "u0": 7,
+    "u1": 13,
+    "v0": 185,
+    "v1": 187,
+    "inner": 1
+   },
+   {
+    "u0": 18,
+    "u1": 24,
+    "v0": 185,
+    "v1": 187,
+    "inner": -1
+   }
+  ],
+  "eyes": [
+   {
+    "u0": 7,
+    "u1": 13,
+    "v0": 189,
+    "v1": 191,
+    "skin": 196
+   },
+   {
+    "u0": 18,
+    "u1": 24,
+    "v0": 189,
+    "v1": 191,
+    "skin": 196
+   }
+  ],
+  "mouth": {
+   "cx": 16,
+   "hw": 4,
+   "seam": 211,
+   "lip": [
+    212,
+    215
+   ],
+   "chin": [
+    216,
+    221
+   ],
+   "skin": 208,
+   "corners": [
+    12,
+    13,
+    19,
+    20
+   ]
+  },
+  "jaw": {
+   "hinge": [
+    30,
+    -120
+   ],
+   "deg": 3,
+   "verts": [
+    [
+     97,
+     -77,
+     0,
+     1
+    ],
+    [
+     95,
+     -78,
+     -12,
+     1
+    ],
+    [
+     95,
+     -78,
+     12,
+     1
+    ],
+    [
+     89,
+     -73,
+     -14,
+     1
+    ],
+    [
+     89,
+     -73,
+     14,
+     1
+    ],
+    [
+     89,
+     -70,
+     0,
+     1
+    ],
+    [
+     54,
+     -79,
+     0,
+     0.8
+    ],
+    [
+     36,
+     -90,
+     -43,
+     0.35
+    ],
+    [
+     36,
+     -90,
+     43,
+     0.35
+    ]
+   ]
+  }
+ },
+ "lily": {
+  "name": "Lily Klein",
+  "models": [
+   "EV_041",
+   "EV_044",
+   "EV_04D",
+   "EV_047"
+  ],
+  "_note": "same texels in all four; EV_047's head corners checksum differently (second sum).",
+  "coord": 2,
+  "first": 144,
+  "count": 492,
+  "sum": [
+   295025890,
+   935495404
+  ],
+  "tile": 1,
+  "box": [
+   4,
+   34,
+   28,
+   80
+  ],
+  "brows": [
+   {
+    "u0": 8,
+    "u1": 13,
+    "v0": 37,
+    "v1": 39,
+    "inner": 1
+   },
+   {
+    "u0": 18,
+    "u1": 23,
+    "v0": 37,
+    "v1": 39,
+    "inner": -1
+   }
+  ],
+  "eyes": [
+   {
+    "u0": 7,
+    "u1": 12,
+    "v0": 43,
+    "v1": 45,
+    "skin": 49
+   },
+   {
+    "u0": 19,
+    "u1": 24,
+    "v0": 43,
+    "v1": 45,
+    "skin": 49
+   }
+  ],
+  "mouth": {
+   "cx": 15.5,
+   "hw": 2.5,
+   "seam": 62,
+   "lip": [
+    63,
+    66
+   ],
+   "chin": [
+    67,
+    72
+   ],
+   "skin": 60,
+   "corners": [
+    13,
+    14,
+    17,
+    18
+   ]
+  },
+  "jaw": {
+   "hinge": [
+    15,
+    -110
+   ],
+   "deg": 3,
+   "verts": [
+    [
+     78,
+     -67,
+     0,
+     1
+    ],
+    [
+     73,
+     -61,
+     -9,
+     1
+    ],
+    [
+     73,
+     -61,
+     9,
+     1
+    ],
+    [
+     62,
+     -54,
+     -13,
+     0.9
+    ],
+    [
+     62,
+     -54,
+     13,
+     0.9
+    ],
+    [
+     37,
+     -57,
+     0,
+     0.8
+    ],
+    [
+     15,
+     -70,
+     -41,
+     0.35
+    ],
+    [
+     15,
+     -70,
+     42,
+     0.35
+    ]
+   ]
+  }
+ },
+ "andy": {
+  "name": "Andy Holland",
+  "models": [
+   "EV_080"
+  ],
+  "_note": "2/13 e6 only. The painted face already grimaces (mouth half open, rows 63-69): the seam is the lower dark row.",
+  "coord": 2,
+  "first": 264,
+  "count": 393,
+  "sum": 584208565,
+  "tile": 1,
+  "box": [
+   2,
+   26,
+   30,
+   92
+  ],
+  "brows": [
+   {
+    "u0": 8,
+    "u1": 13,
+    "v0": 33,
+    "v1": 36,
+    "inner": 1
+   },
+   {
+    "u0": 18,
+    "u1": 23,
+    "v0": 33,
+    "v1": 36,
+    "inner": -1
+   }
+  ],
+  "eyes": [
+   {
+    "u0": 6,
+    "u1": 12,
+    "v0": 38,
+    "v1": 39,
+    "skin": 45
+   },
+   {
+    "u0": 19,
+    "u1": 25,
+    "v0": 38,
+    "v1": 39,
+    "skin": 45
+   }
+  ],
+  "mouth": {
+   "cx": 15.5,
+   "hw": 7,
+   "seam": 64,
+   "lip": [
+    65,
+    70
+   ],
+   "chin": [
+    71,
+    83
+   ],
+   "skin": 60,
+   "corners": [
+    8,
+    9,
+    22,
+    23
+   ]
+  },
+  "jaw": {
+   "hinge": [
+    110,
+    -115
+   ],
+   "deg": 3,
+   "verts": [
+    [
+     214,
+     -64,
+     0,
+     1
+    ],
+    [
+     204,
+     -53,
+     -27,
+     1
+    ],
+    [
+     204,
+     -53,
+     27,
+     1
+    ],
+    [
+     182,
+     -37,
+     -35,
+     0.9
+    ],
+    [
+     182,
+     -37,
+     35,
+     0.9
+    ],
+    [
+     125,
+     -51,
+     -68,
+     0.4
+    ],
+    [
+     125,
+     -51,
+     68,
+     0.4
+    ],
+    [
+     165,
+     -76,
+     -73,
+     0.35
+    ],
+    [
+     165,
+     -76,
+     73,
+     0.35
+    ]
+   ]
+  },
+  "emoK": 1.4,
+  "_emoK": "NOT THE GAME: expression gain for this face (user 2026-11-29: \"Andy is much more emotional\"); 1 = as the others",
+  "mouthK": 2,
+  "_mouthK": "NOT THE GAME: mouth gain (user 2026-11-29: \"andy's mouth doesn't open even when he screams\"): +1/+2 rows by loudness, jaw x2"
+ },
+ "vincent": {
+  "name": "Vincent Goldman",
+  "models": [
+   "EV_05F"
+  ],
+  "_note": "2/13 e2 only (his last scene, Hypnos). Painted upside down: flip v, rig in face space.",
+  "coord": 2,
+  "first": 165,
+  "count": 501,
+  "sum": 307104884,
+  "tile": 1,
+  "flip": "v",
+  "box": [
+   2,
+   150,
+   30,
+   255
+  ],
+  "brows": [
+   {
+    "u0": 5,
+    "u1": 12,
+    "v0": 198,
+    "v1": 200,
+    "inner": 1
+   },
+   {
+    "u0": 19,
+    "u1": 26,
+    "v0": 198,
+    "v1": 200,
+    "inner": -1
+   }
+  ],
+  "eyes": [
+   {
+    "u0": 5,
+    "u1": 12,
+    "v0": 202,
+    "v1": 204,
+    "skin": 210
+   },
+   {
+    "u0": 19,
+    "u1": 26,
+    "v0": 202,
+    "v1": 204,
+    "skin": 210
+   }
+  ],
+  "mouth": {
+   "cx": 15.5,
+   "hw": 5.5,
+   "seam": 233,
+   "lip": [
+    234,
+    238
+   ],
+   "chin": [
+    239,
+    249
+   ],
+   "skin": 230,
+   "corners": [
+    10,
+    11,
+    20,
+    21
+   ]
+  },
+  "jaw": {
+   "hinge": [
+    40,
+    -165
+   ],
+   "deg": 3,
+   "verts": [
+    [
+     117,
+     -109,
+     -3,
+     1
+    ],
+    [
+     117,
+     -109,
+     3,
+     1
+    ],
+    [
+     109,
+     -103,
+     -13,
+     1
+    ],
+    [
+     109,
+     -103,
+     13,
+     1
+    ],
+    [
+     116,
+     -135,
+     -12,
+     0.5
+    ],
+    [
+     116,
+     -135,
+     12,
+     0.5
+    ],
+    [
+     68,
+     -115,
+     -36,
+     0.35
+    ],
+    [
+     68,
+     -115,
+     37,
+     0.35
+    ],
+    [
+     78,
+     -70,
+     -41,
+     0.2
+    ],
+    [
+     78,
+     -70,
+     41,
+     0.2
+    ]
+   ]
+  }
+ },
+ "andy_hood": {
+  "name": "Andy Holland (hooded, EV_07A)",
+  "as": "andy",
+  "models": [
+   "EV_07A",
+   "EV_07D"
+  ],
+  "_note": "13/0 e5, the library intro (user 2026-11-29: \"doesn't have facial animations for Andy\"). Same head as EV_080 (60 of 70 head positions shared, the jaw verts land on the chin), face painted upside down on tile 1 at u 2..30, v 150..255: flip v, rig in face space (tile v = 405 - v). Eyes tile 217-219 (face 186-188, whites 188), lid colour face 193, brows 221-223, the mouth 186-192: parting = dark row tile 192 (face 213), lower lip shadow tile 187-188, chin 169-181.",
+  "coord": 2,
+  "first": 267,
+  "count": 393,
+  "sum": 713412507,
+  "tile": 1,
+  "flip": "v",
+  "box": [
+   2,
+   150,
+   30,
+   255
+  ],
+  "brows": [
+   {
+    "u0": 5,
+    "u1": 12,
+    "v0": 182,
+    "v1": 184,
+    "inner": 1
+   },
+   {
+    "u0": 19,
+    "u1": 26,
+    "v0": 182,
+    "v1": 184,
+    "inner": -1
+   }
+  ],
+  "eyes": [
+   {
+    "u0": 5,
+    "u1": 12,
+    "v0": 186,
+    "v1": 188,
+    "skin": 193
+   },
+   {
+    "u0": 19,
+    "u1": 26,
+    "v0": 186,
+    "v1": 188,
+    "skin": 193
+   }
+  ],
+  "mouth": {
+   "cx": 15.5,
+   "hw": 6.5,
+   "seam": 213,
+   "lip": [
+    214,
+    218
+   ],
+   "chin": [
+    219,
+    233
+   ],
+   "skin": 210,
+   "corners": [
+    8,
+    9,
+    22,
+    23
+   ]
+  },
+  "jaw": {
+   "hinge": [
+    110,
+    -115
+   ],
+   "deg": 3,
+   "verts": [
+    [
+     214,
+     -64,
+     0,
+     1
+    ],
+    [
+     204,
+     -53,
+     -27,
+     1
+    ],
+    [
+     204,
+     -53,
+     27,
+     1
+    ],
+    [
+     182,
+     -37,
+     -35,
+     0.9
+    ],
+    [
+     182,
+     -37,
+     35,
+     0.9
+    ],
+    [
+     125,
+     -51,
+     -68,
+     0.4
+    ],
+    [
+     125,
+     -51,
+     68,
+     0.4
+    ],
+    [
+     165,
+     -76,
+     -73,
+     0.35
+    ],
+    [
+     165,
+     -76,
+     73,
+     0.35
+    ]
+   ]
+  },
+  "emoK": 1.4,
+  "mouthK": 2
+ }
+}

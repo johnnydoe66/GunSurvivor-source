@@ -1,0 +1,317 @@
+{
+ "_about": "NOT THE GAME: per voice line (XA track_channel) the speaker's expression for the animated faces (faces.js). Our own tags, read from the subtitle text and the scene (user 2026-11-01: per-line emotions). who: the rig that speaks it; left out = from the caption's side (x > 0 = Ark, x < 0 = the other speaker). emo: calm, pain, anger, sadness, joy, determination, fear, anxiety, surprise, smirk. k: strength 0..1 (default 1). The cutscene editor's Face track overrides these per scene (cut doc faceLines). who for the other side (2026-11-01, second pass): lott, lily, andy, vincent (rigged faces); mother (the tape in 11/6 e4) and pa (the island announcements) have no face. XA_25_0 'Mister!' is given to Lily by pitch (525 Hz; Lily speaks at 455-530, Lott at 180-240 and only shouts higher) - not certain.",
+ "18_3": {
+  "emo": "surprise"
+ },
+ "19_0": {
+  "emo": "anger"
+ },
+ "19_2": {
+  "emo": "fear"
+ },
+ "19_4": {
+  "emo": "determination"
+ },
+ "20_0": {
+  "emo": "anxiety",
+  "k": 0.6
+ },
+ "20_2": {
+  "emo": "calm"
+ },
+ "20_4": {
+  "emo": "surprise",
+  "k": 0.5
+ },
+ "20_6": {
+  "emo": "determination",
+  "k": 0.7
+ },
+ "21_0": {
+  "emo": "determination"
+ },
+ "22_1": {
+  "emo": "anxiety"
+ },
+ "24_0": {
+  "emo": "surprise"
+ },
+ "24_2": {
+  "emo": "anger"
+ },
+ "23_0": {
+  "emo": "surprise"
+ },
+ "23_2": {
+  "emo": "fear"
+ },
+ "7_0": {
+  "emo": "surprise",
+  "k": 0.5
+ },
+ "7_1": {
+  "emo": "pain"
+ },
+ "7_3": {
+  "emo": "anxiety"
+ },
+ "7_5": {
+  "emo": "anger"
+ },
+ "0_3": {
+  "emo": "anxiety",
+  "k": 0.7
+ },
+ "0_4": {
+  "emo": "surprise",
+  "k": 0.5
+ },
+ "0_5": {
+  "emo": "surprise"
+ },
+ "1_1": {
+  "emo": "fear"
+ },
+ "1_3": {
+  "emo": "anger"
+ },
+ "0_0": {
+  "emo": "anxiety"
+ },
+ "0_1": {
+  "emo": "pain"
+ },
+ "0_2": {
+  "emo": "fear",
+  "k": 0.7
+ },
+ "9_0": {
+  "emo": "calm"
+ },
+ "9_1": {
+  "emo": "pain"
+ },
+ "9_2": {
+  "emo": "pain"
+ },
+ "10_0": {
+  "emo": "surprise"
+ },
+ "10_2": {
+  "emo": "surprise",
+  "k": 0.6
+ },
+ "10_6": {
+  "emo": "calm"
+ },
+ "11_0": {
+  "emo": "surprise",
+  "k": 0.5
+ },
+ "11_4": {
+  "emo": "calm"
+ },
+ "11_6": {
+  "emo": "sadness",
+  "k": 0.7
+ },
+ "5_0": {
+  "emo": "anger"
+ },
+ "5_2": {
+  "emo": "anger"
+ },
+ "5_5": {
+  "emo": "confused"
+ },
+ "5_6": {
+  "emo": "surprise",
+  "k": 0.5
+ },
+ "6_0": {
+  "emo": "surprise",
+  "k": 0.6
+ },
+ "4_0": {
+  "emo": "surprise",
+  "k": 0.6
+ },
+ "4_2": {
+  "emo": "surprise"
+ },
+ "13_0": {
+  "emo": "determination"
+ },
+ "14_0": {
+  "emo": "calm"
+ },
+ "14_4": {
+  "emo": "surprise",
+  "k": 0.5
+ },
+ "14_6": {
+  "emo": "surprise"
+ },
+ "15_0": {
+  "emo": "sadness",
+  "k": 0.6
+ },
+ "15_1": {
+  "emo": "sadness"
+ },
+ "15_2": {
+  "emo": "determination"
+ },
+ "15_3": {
+  "emo": "calm"
+ },
+ "25_1": {
+  "emo": "determination"
+ },
+ "26_0": {
+  "emo": "determination"
+ },
+ "26_1": {
+  "emo": "fear"
+ },
+ "18_2": {
+  "who": "lott",
+  "emo": "fear"
+ },
+ "19_1": {
+  "who": "lott",
+  "emo": "fear"
+ },
+ "19_3": {
+  "who": "lott",
+  "emo": "fear"
+ },
+ "20_3": {
+  "who": "lott",
+  "emo": "anxiety",
+  "k": 0.4
+ },
+ "20_5": {
+  "who": "lott",
+  "emo": "anxiety",
+  "k": 0.3
+ },
+ "11_1": {
+  "who": "lott",
+  "emo": "anger"
+ },
+ "11_2": {
+  "who": "lott",
+  "emo": "fear",
+  "k": 0.8
+ },
+ "11_5": {
+  "who": "lott",
+  "emo": "anger",
+  "k": 0.9
+ },
+ "10_4": {
+  "who": "lily",
+  "emo": "fear"
+ },
+ "10_5": {
+  "who": "lily",
+  "emo": "fear"
+ },
+ "10_7": {
+  "who": "lily",
+  "emo": "anxiety",
+  "k": 0.6
+ },
+ "11_3": {
+  "who": "lily",
+  "emo": "fear",
+  "k": 0.8
+ },
+ "14_1": {
+  "who": "lily",
+  "emo": "sadness",
+  "k": 0.8
+ },
+ "14_3": {
+  "who": "lily",
+  "emo": "anxiety",
+  "k": 0.6
+ },
+ "14_5": {
+  "who": "lily",
+  "emo": "anxiety",
+  "k": 0.7
+ },
+ "14_7": {
+  "who": "lily",
+  "emo": "sadness"
+ },
+ "25_0": {
+  "who": "lily",
+  "emo": "surprise",
+  "k": 0.7
+ },
+ "10_1": {
+  "who": "mother"
+ },
+ "10_3": {
+  "who": "mother"
+ },
+ "20_1": {
+  "who": "pa"
+ },
+ "25_2": {
+  "who": "pa"
+ },
+ "22_2": {
+  "who": "vincent",
+  "emo": "anger",
+  "k": 0.8
+ },
+ "22_3": {
+  "who": "vincent",
+  "emo": "pain"
+ },
+ "24_1": {
+  "who": "andy",
+  "emo": "smirk"
+ },
+ "24_3": {
+  "who": "andy",
+  "emo": "anger"
+ },
+ "24_4": {
+  "who": "andy",
+  "emo": "pain"
+ },
+ "5_1": {
+  "who": "andy",
+  "emo": "fear"
+ },
+ "5_3": {
+  "who": "andy",
+  "emo": "fear"
+ },
+ "5_4": {
+  "who": "andy",
+  "emo": "anger",
+  "seg": [
+   [
+    0,
+    "surprise"
+   ],
+   [
+    44,
+    "anger"
+   ]
+  ]
+ },
+ "4_3": {
+  "who": "andy",
+  "emo": "anger"
+ },
+ "7_4": {
+  "who": "lott"
+ }
+}
